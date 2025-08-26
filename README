@@ -1,0 +1,8 @@
+para rodar use o seguinte comando
+
+    python3.13.exe -m pytest test_calcpontos.py -v
+
+    a imagem de teste rodando esta no diretorio de img
+    
+    
+
